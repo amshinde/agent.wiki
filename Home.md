@@ -6,7 +6,7 @@
 Virtual Machine agent for hardware virtualized containers.
 
 ## Role
-[`agent`](https://github.com/clearcontainers/agent) is a daemon running in the
+[`agent`](https://github.com/clearcontainers/agent) is a daemon that runs in the
 guest as a supervisor for managing containers and processes potentially running
 within those containers.
 
